@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f2f2f2;
+}
+
+.calculator {
+    width: 260px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.screen {
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 60px;
+    height: 50px;
+    font-size: 22px;
+    margin: 5px;
+    border: none;
+    background: #eee;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddd;
+}
+
+.equal {
+    background: #4CAF50;
+    color: white;
+}
+
+.equal:hover {
+    background: #45a049;
+}
